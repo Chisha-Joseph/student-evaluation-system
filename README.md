@@ -133,6 +133,11 @@ credentials. Useful commands:
 | `gh issue close 3 -c "fixed in abc1234"` | Close an issue after fixing it on Day 9 |
 | `gh auth status` | Confirm the login is still valid |
 
+> **Network note.** GitHub is intermittently unreachable from this network, so Git on this
+> machine is configured to send only `github.com` traffic through the local proxy on port 7890.
+> If a push fails, check that the proxy client is running. To disable the setting:
+> `git config --global --unset http.https://github.com.proxy`
+
 ## 9. Author
 
 Joseph (约瑟夫) — Taizhou University
