@@ -63,13 +63,21 @@ The script drops and recreates the `student_eval` database with `utf8mb4`.
 
 ### 5.2 Backend
 
+The database password is **not committed** (this is a public repository). Set it once per machine:
+
+```powershell
+setx DB_PASSWORD "your_mysql_root_password"
+```
+
+`setx` only affects newly started processes, so close and reopen your terminal (and VS Code)
+after running it. Then:
+
 ```bash
 cd backend
 mvn spring-boot:run
 ```
 
-Configuration lives in `backend/src/main/resources/application.yml`.
-The database password can be overridden without editing the file:
+Alternatively set it for the current shell only:
 
 ```powershell
 $env:DB_PASSWORD="your_mysql_root_password"
