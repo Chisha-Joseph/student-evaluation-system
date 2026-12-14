@@ -16,7 +16,9 @@ spring:
   jpa:
     hibernate:
       ddl-auto: update
-    open-in-view: false
+    # Kept on purpose: DTO mapping in the controllers reads lazily loaded
+    # associations (class, major, reviewer names) while rendering the response.
+    open-in-view: true
     properties:
       hibernate:
         format_sql: true
@@ -31,6 +33,12 @@ spring:
 app:
   # Directory where uploaded supporting attachments are stored (local storage requirement)
   upload-dir: ${UPLOAD_DIR:./uploads}
+
+  jwt:
+    # HS256 needs at least 32 characters. Override with the JWT_SECRET environment
+    # variable in production; the default is only for local demonstration.
+    secret: ${JWT_SECRET:student-eval-demo-secret-key-change-me-2026-12}
+    expiration-hours: ${JWT_EXPIRATION_HOURS:12}
 
 logging:
   level:
