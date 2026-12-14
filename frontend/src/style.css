@@ -1,9 +1,9 @@
 :root {
-  font-family: 'Segoe UI', 'Microsoft YaHei', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  font-family: 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif;
   line-height: 1.5;
   font-weight: 400;
   color: #303133;
-  background-color: #f5f7fa;
+  background-color: #f2f5f9;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -18,4 +18,73 @@ body {
 
 #app {
   min-height: 100vh;
+}
+
+.page {
+  padding: 20px 24px 40px;
+}
+
+.page-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.page-title {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+  color: #1f2d3d;
+}
+
+.page-subtitle {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: #8492a6;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+.card-block {
+  background: #fff;
+  border-radius: 10px;
+  padding: 18px 20px;
+  box-shadow: 0 1px 3px rgba(31, 45, 61, 0.06);
+}
+
+.section-title {
+  font-size: 15px;
+  font-weight: 600;
+  margin: 0 0 12px;
+  color: #1f2d3d;
+}
+
+.muted {
+  color: #909399;
+  font-size: 13px;
+}
+
+.detail-grid {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  row-gap: 10px;
+  column-gap: 12px;
+  font-size: 14px;
+}
+
+.detail-grid .label {
+  color: #909399;
+}
+
+.el-card {
+  border-radius: 10px;
 }
