@@ -1,0 +1,36 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: student-eval
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/student_eval?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true&useSSL=false
+    username: root
+    password: ${DB_PASSWORD:Joseph@2026}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQLDialect
+        format_sql: true
+    show-sql: true
+
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 20MB
+
+# Application-specific settings
+app:
+  # Directory where uploaded supporting attachments are stored (local storage requirement)
+  upload-dir: ${UPLOAD_DIR:./uploads}
+
+logging:
+  level:
+    com.joseph.studenteval: DEBUG

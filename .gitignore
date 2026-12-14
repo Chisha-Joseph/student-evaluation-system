@@ -1,0 +1,39 @@
+# ---- Java / Maven ----
+target/
+!.mvn/wrapper/maven-wrapper.jar
+*.class
+*.log
+*.jar
+*.war
+hs_err_pid*
+.mvn/timing.properties
+
+# ---- IDE ----
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# ---- Node / Vue ----
+node_modules/
+dist/
+dist-ssr/
+*.local
+.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ---- Runtime data ----
+uploads/
+logs/
+*.db
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
+desktop.ini
