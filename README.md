@@ -110,6 +110,29 @@ Seeded by the data initialization step (added at the MVP milestone):
 | Software testing | 1 | Functional / permission / state-transition tests |
 | Defense preparation | 1 | Report, slides, demo script |
 
-## 8. Author
+## 8. Daily Git Workflow
+
+The rubric requires continuous multi-day commits, so commit after each working feature:
+
+```powershell
+cd "C:\Users\ASUS\Desktop\Joseph\Final Pj AS\student-evaluation-system"
+git add -A
+git commit -m "feat(review): add class representative first-tier approval"
+git push
+```
+
+Conventional prefixes used in this repository: `feat`, `fix`, `docs`, `refactor`, `test`, `chore`.
+
+GitHub CLI is already authenticated on this machine, so `git push` works without re-entering
+credentials. Useful commands:
+
+| Command | Purpose |
+| --- | --- |
+| `gh repo view --web` | Open the repository in the browser |
+| `gh issue list` | List peer-testing bug reports filed by your classmate on Day 8 |
+| `gh issue close 3 -c "fixed in abc1234"` | Close an issue after fixing it on Day 9 |
+| `gh auth status` | Confirm the login is still valid |
+
+## 9. Author
 
 Joseph (约瑟夫) — Taizhou University
