@@ -1,0 +1,14 @@
+# Normalize line endings so Windows and Linux checkouts stay consistent
+* text=auto
+
+# Shell / Maven wrapper scripts must keep LF
+*.sh text eol=lf
+mvnw text eol=lf
+
+# Binary files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.jar binary
